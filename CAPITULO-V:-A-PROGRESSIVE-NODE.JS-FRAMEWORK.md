@@ -29,7 +29,7 @@
 
 ***
  >###  7. Mongoose
-> * PDF | [VIDEO](https://www.youtube.com/watch?v=gfP3aqV38q4) | [DOC](https://www.youtube.com/watch?v=nK418x0ymaw | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/watch?v=gfP3aqV38q4) | [DOC](https://www.youtube.com/watch?v=nK418x0ymaw) | REPOSITORY | MARKETPLACE
 
 ***
  >###  8. Web sockets
