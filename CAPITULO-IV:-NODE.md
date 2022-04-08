@@ -1,6 +1,6 @@
 [EBOOK ORIGINAL](https://docs.google.com/spreadsheets/d/1R3jM07chyzyymdJkjGwNceiwivHEiCySLqEg6vhMrRg/edit#gid=489800605)
 
-![](https://images-na.ssl-images-amazon.com/images/I/41ZrxVzeQwL._SR600%2C315_PIWhiteStrip%2CBottomLeft%2C0%2C35_PIStarRatingTHREEANDHALF%2CBottomLeft%2C360%2C-6_SR600%2C315_ZA37%2C445%2C290%2C400%2C400%2CAmazonEmberBold%2C12%2C4%2C0%2C0%2C5_SCLZZZZZZZ_FMpng_BG255%2C255%2C255.jpg
+![](https://images-na.ssl-images-amazon.com/images/I/41ZrxVzeQwL._SR600%2C315_PIWhiteStrip%2CBottomLeft%2C0%2C35_PIStarRatingTHREEANDHALF%2CBottomLeft%2C360%2C-6_SR600%2C315_ZA37%2C445%2C290%2C400%2C400%2CAmazonEmberBold%2C12%2C4%2C0%2C0%2C5_SCLZZZZZZZ_FMpng_BG255%2C255%2C255.jpg)
 
 [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F524158278321203%2Fpermalink%2F1183500699053621%2F&sa=D&sntz=1&usg=AOvVaw0ZQF2YV38VC-ge8LUVOIoY)   [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F524158278321203%2Fpermalink%2F1183500995720258%2F&sa=D&sntz=1&usg=AOvVaw3LSwikGP0eZk_57JElMhNs)  [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F524158278321203%2Fpermalink%2F1183501285720229%2F&sa=D&sntz=1&usg=AOvVaw3NWA3ZDgY7ihIul3cYF1MA)  
 
